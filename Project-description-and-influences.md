@@ -1,3 +1,8 @@
+# Project Description (Brief):
+
+* Two Paragraphs at least
+* No more than three paragraphs
+
 #Influences - Brief
 
 ## Influence 1
