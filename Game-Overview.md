@@ -15,9 +15,6 @@ A young archeologist falls into a cave during an excavation where she learns tha
 
 ## Team
 Anabela Marto - Art
-
 Ever Solano - Story
-
 Jony Costa - Music and Sound Design
-
 Nuno Duarte - Programming and Level Design
