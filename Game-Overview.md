@@ -1,19 +1,19 @@
-## Overview
+## Game Concept
+A young archeologist falls into a cave during an excavation where she learns that ancient gods of one culture have trapped their counterparts from another culture into oblivion. Entrusted by the last remaining power of the only deity left, she must travel through different levels, acquiring combat experience and knowledge that will allow her to defeat her enemies and survive this fantastic underworld, in order to rediscover a long forgotten mythology.
 
-### Theme / Setting / Genre
-* Insert Theme here
+## Features
+* 2D Game
+* 3/4 Top-down view
+* PvE (Player versus Environment) 
+* Female protagonist
+* Multiple weapons/skills
+* Rich story based on Lusitanian and Roman mythology
+* 10 different levels
 
-### Core Gameplay Mechanics Brief
-* Gameplay Mechanic 1
-* Gameplay Mechanic 2
-* Gameplay Mechanic 3
-* Gameplay Mechanic 4
+## Genre
+2D Single-player Action Adventure 
 
-### Targeted platforms
-* Example Platform 1 Here
-* Example Platform 2 Here
-* Example Platform 3 Here
-
-### Monetization model (Brief/Document) 
-* Monetization Type (Premium, Paid Alpha/Beta/Final, Ad Driven, Micro-transactions, Subscription, etc.)
-* Link to Monetization Document (How do you plan to monetize the game?)
+## Team
+Anabela Marto - Art
+Ever Solano - Story
+Jony Costa: Music and Sound Design
