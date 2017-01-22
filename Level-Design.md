@@ -13,7 +13,8 @@ This level aims to introduce the player to the game, thus providing multiple roo
 
 ## Level 2
 
-The second level introduces a new enemy, Fire Priest, and a new trap, Rotating Fire Pillar. Despite the level being mostly straightforward with little backtracking, many rooms are covered with a fire barrier that must be deactivated in the furnaces. There exist two fire barriers that protect the way to the boss and a final barrier activated inside the boss room after the battle begins that is affected by the boss itself and is extinguished when he is defeated. The mini-boss of this level is a Cyclops which upon defeat bestows the player with the Fire Throw ability. The boss is Vulcanus from who the player gains its first subweapon the Shield of Trebaruna. This thus serves the purpose of showing the player that there are structures which can affect map wide elements and provides the player with a subweapon thus filling all the player's skill slots.
+The second level introduces a new enemy, Fire Priest, and a new trap, Rotating Fire Pillar. Despite the level being mostly straightforward with little backtracking, many rooms are covered with a fire barrier that must be deactivated in the furnaces. There exist two fire barriers that protect the way to the boss and a final barrier activated inside the boss room after the battle begins that is affected by the boss itself and is extinguished when he is defeated. The mini-boss of this level is a Cyclops which upon defeat bestows the player with the Fire Throw ability. The boss is Vulcanus from who the player gains its first subweapon the Shield of Trebaruna. 
+This level serves the purpose of showing the player that there are structures which can affect map wide elements and provides the player with a subweapon thus filling all the player's skill slots.
 
 ## Level 3
 
@@ -23,7 +24,13 @@ The second room contains two fire priests across an inacessible region and far e
 The third room introduces the vine trap. It exists right upon entering the room and is unavoidable so that the player clearly understands what caused the shift in his controls. The trap is located in such a way that the player is forced to leave the room if he doesn't notice the shift in the controls,this should thus cause enough of a visual difference that the player will understand that at least something unexpected happen, forcing him to be more attentive the next time he touches the trap. The room continues with a small fight we two simple zombie enemies, while having two directions cut off by vine traps, ensuring the player learns to fight under the influence of this trap.
 The following room has a mixture of both fire priests and zombies in which the doors are locked until all enemies are defeated. This level presents an owl statue which the player may choose to use to try to separate enemies will fighting them and take advantage of his ranged skills.
 The next room also contains locked doors until all enemies are defeat, yet this time the corridors are straighter, while introducing wall mounted arrow traps to the fight.
-The fifth room introduces the faun statue and although there is a safe route by going along the left river the room aims to wither down the players life before throwing him into the next room.
-The sixth room is the first major challenge room which contains two viable routes for the player to choose.
-The seventh room has a big amount of enemies but also contains enough HP vials to fully heal the player if he is up to the challenge.
-The eight room 
+The sixth room introduces the faun statue and although there is a safe route by going along the left river the room aims to wither down the players life before throwing him into the next room.
+The seventh room is the first major challenge room which contains two viable routes for the player to choose.
+The eight room has a big amount of enemies but also contains enough HP vials to fully heal the player if he is up to the challenge.
+The following room is the last challenge room before a safe point is reached. This room is a sorts of final test of what this level contained.
+In the initial design the next room would be the mini-boss room in which we would face a non-aggressive enemy. Faunus was meant to mostly present a projectile dodging challenge while spawning vine traps and faun statues for each round. This room didn't make it to the final prototype build thus the difficulty of the previous room was increased to compensate.
+The next room is again an altar with enough HP vials to fully heal the player.
+The following room contains three possible paths for the player to choose serving mostly to create distance between mini-boss and boss challenges.
+The final room before the boss is again a lockdown room until enemies are defeat and serves the purpose of withering down the player's health a bit before engaging the boss.
+The boss of this stage is very gimmicky and tries to incorporate the drunk state effect not only on the boss's attacks but also on the way the buttons affect the gates.
+This level expects the player to fully master combat in situations where the environment can be very unforgiving.
