@@ -1,4 +1,11 @@
+The mechanics refered here are the ones that were implemented in the prototype.
 
+#Player
+
+The player can move in 8 directions, up, down, left, right and the directions inbetween these.
+The main weapon is a sword which has a swing like strike covering approximately a 180º area.
+As sub weapons the player can choose between a small 360º anti-projectile shield or a crossbow which launches a projectile in the direction the player is currently facing.
+The player can choose between two abilities, a dash which quickly covers a small distance or a throwable fireball which will travel a small distance and burn for a few seconds on the area it stops damaging enemies who touch it.
 
 #AI
 
