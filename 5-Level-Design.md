@@ -11,6 +11,8 @@ After the fight the player is led to a room which contains an Altar. The Altar i
 The next room is a room where all elements introduced in this level are used to test the player one final time before he faces the boss, Minerva, in the last room.
 This level aims to introduce the player to the game, thus providing multiple rooms with only the new element presented and offering small challenges to test if they player has understood the basics of combat.
 
+![](images/level1_sketch.jpg)
+
 ## Level 2
 
 The second level introduces a new enemy, Fire Priest, and a new trap, Rotating Fire Pillar. Despite the level being mostly straightforward with little backtracking, many rooms are covered with a fire barrier that must be deactivated in the furnaces. There exist two fire barriers that protect the way to the boss and a final barrier activated inside the boss room after the battle begins that is affected by the boss itself and is extinguished when he is defeated. The mini-boss of this level is a Cyclops which upon defeat bestows the player with the Fire Throw ability. The boss is Vulcanus from who the player gains its first subweapon the Shield of Trebaruna. 
