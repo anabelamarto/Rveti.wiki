@@ -38,5 +38,3 @@ The following room contains three possible paths for the player to choose servin
 The final room before the boss is again a lockdown room until enemies are defeat and serves the purpose of withering down the player's health a bit before engaging the boss.
 The boss of this stage is very gimmicky and tries to incorporate the drunk state effect not only on the boss's attacks but also on the way the buttons affect the gates.
 This level expects the player to fully master combat in situations where the environment can be very unforgiving.
-
-[[/images/level_3.png]]
