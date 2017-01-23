@@ -1,5 +1,5 @@
 # Rveti
-## Dig up lusitan past beliefs
+Dig up lusitan past beliefs
 
 #Game Overview
 ## Game Concept
