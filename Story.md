@@ -1,38 +1,38 @@
 ##FIRST LEVEL
 
-Outline
+###Outline
 
 A young Archeologist finds herself at the beginning of an amazing adventure, after she falls through a mistical wall into a world where she encounters an ancient Lusitanian Goddess who has been trapped by Roman deities.
 
-Synopsis
+###Synopsis
 
 Joana, the young Archeology student, finds herself in strange place, divided by multiple rooms, decorated with imagery of both Roman and Lusitanian mythology, after falling through an interdimensional portal that she found during an archeological intervention in the City of Porto. There, the young archeologist, with a curious nature, begins to explore the place and finds statues, altars, well conserved paints,  handicrafts and other imagery dedicated to mythical of different ancient pantheons. While walking to the first room, and appreciating the art, first, enthusiast about her discovery and then about how to come back to her reality, she hears the voice of an ancient Goddess: Trebaruna. She tells her that she and other Lusitanian gods have been trapped since mythological times by Roman deities, commanded by Jupiter, and asks Joana’s help to liberate the Lusitanian gods. Thus, Joana’s adventure begins…
 
-Hero:
+###Hero:
 
 Joana, a young amateur archeologist and student, who is presented as a curious person but of shy and nervous attitude. When she appears in the level, she is excited of her discovery, but quickly she wonders how could she do to come back to her reality and she learns from Trebaruna the true nature of the situation, that the Lusitanian Gods have been held captive since long time ago, making people to forget their myths and one part of their history. Joana gains valor to begin the path for their liberation. 
 
-Enemy: 
+###Enemy: 
 
 Minerva
 
-Powers:
+###Powers:
 
 Minerva is able to throw spears that she make appear in her right hand, is very strong and powerful in her attacks, and can freeze her opponents with throwing the web of a spider that she follows her, Arachne, for few seconds, time in which she beats her opponents and throw her spears. She is in charge to maintain Trebaruna’s physical manifestation trapped, as well as to be vigilant of her powers. When she encounters Joana, at the beginning of the game, after Joana has heard the voice of Trebaruna guiding her, she manifest to Joana and tries to convince her to join the Roman side, telling her that she is one of the main reasons The Lusitanian deities are not remembered, as Minerva’s original nature was associated with memories, thus her name. She keeps Trebaruna’s altars covered with Arachnes web, making impossible to anyone to be in contact with them, unless she is defeated.
 
-Minions:
+###Minions:
 
 Minerva’s Owl:
 
 Originally named Nyctimene, the Owl was a young girl who ran away from violence and hid in the shadows in the forest, until Minerva offered her help and transformed her in a bird. She is able to see in the dark and uses her ability to create darkness at will, which works to scare and confuse her opponents. Once in the dark, she can attack flying and biting, using that tactics until her enemies slowly lose their energy. In order to defeat Minerva’s Owl, Joana must go through the dark space, from room to room, localize the lanterns and fire them up, but must do it while the Owl approaches, in order to successfully be close enough to hit her several times and weaken her. Once she defeats the Owl, Minerva appears.
 
-Lusitanian Goddess:
+###Lusitanian Goddess:
 
 Trebaruna: She had the power to take Minerva’s place, even when the Roman mythology arrived to the Iberia. One of the commanders in the battle against the Roman Gods, when they were overcame by their power, she was one of the few that couldn’t be completely captured and forgotten. Her soul lives awaiting and trapped in one of the regions where the Roman Gods control. She is the first Lusitanian deity that Joana encounters in her adventure, and tells her what she must do to liberate her from Minerva’s control and how she could liberate the rest of the Lusitanian Gods that are still in existence. Her physical being is being kept at Jupiter’s Palace, with the other Lusitanian Beings, and that she is just able to talk to her as a kind mirage, an image of what she was and her will to help her tribe and kind. She reveals herself as the One Who Protected the Clan and Kind of the Lusitanian Gods, being an honorable deity that even Romans once admired, as the “Augusta”, going beyond the private, local or regional cult, which made her a threat in the eyes of the Roman deities. 
 
 Trebaruna has several altars that are sealed with Arachne’s web and just can be opened once Minerva is defeated. These altars can help Joana during her journey as they can gather different abilities that Joana can trade for valuable objects and coins that her opponents keep and belonged to the Lusitanian Gods. The Lusitanian Goddess possess as well several objects that could increase Joana’s abilities, such as her Shield, which are kept by different Gods in different dimensions.
 
-Level Traps/obstacles:
+###Level Traps/obstacles:
 
 Several guardians are situated in different rooms along the level. They are the low level enemies that Joana must fight or avoid in order to advance. 
 
@@ -42,7 +42,7 @@ Once she encounters Minerva’s Owl, which will be the first real confrontation 
 
 She must avoid walking and touching several areas once she goes deeper into the level, as there are several webs made by Arachne, Minerva’s spider companion, which will held Joana immobile for some seconds, making her an easy target for Minerva’s attacks.
 
-Level description
+###Level description
 
 The first level has different rooms, when the game begins, Joana awakens after she was passed out, and finds herself in a big room full of statues and paints, along with other items, that present a mixture of Roman and Lusitanian mythology. Some of the items are unrecognizable for her, as seem to be the addition of several different traditions. She finds an altar, that she recognizes as being part of the cult to the Lusitanian Goddess Trebaruna, and when she tries to touch it, Trebaruna manifest, telling her what happened to the Lusitanian Gods in the hands of the Roman Gods several centuries ago. That first room looks first as a cave but transitions into a kind of Palace, which has a big Owl statue in front, Joana goes, there are big pillars and the walls are covered by statues, surrounded by olive trees. The pillars are in bad condition and looks like an academy of some sort. 
 
@@ -50,19 +50,19 @@ While walking the first part of the level, several guardians appear and ask to i
 
 ##SECOND LEVEL
 
-Synopsis:
+###Synopsis:
 
 Our heroine comes from her confrontation with Minerva and her success to free Trebaruna. She now finds herself within the depths of a volcano, where she has to find Trebaruna’s shield that has been honored to the God Vulcan by Jupiter, and to save Endovelicus from that place. But the Roman God is not willing to give it up so easily and with the help of the Cyclops, the Ancient Priest and the fire from his furnace, he will try to stop her.
 
-Enemy:
+###Enemy:
 
 Vulcan
 
-Powers: 
+###Powers: 
 
 Vulcan is able to throw fireballs. When angry, he can struck with his hammer and liberate fire and lightning blast all over the place and cause tremors.  He can cover from attacks using firewalls, as he is one of the three fires of the cult, the defensive one.  He can trap Joana throwing a chain that holds her captive for some seconds, and allows him to send the fireballs. (The chain was used with Prometheus, and the struck that produced tremors and a volcanoe to be active was a belief among his followers). He is ugly in nature, with red face with black eyes, and covered black because his long time in the forge. He has a malformation in his leg.
 
-Other Enemies:
+###Other Enemies:
 
 Cyclops: Pyracmon, Brontes and Steropes. They were in charge of giving Jupiter his light bolts. As Vulcan made arms and artifacts for the Gods, these Titans were working as their assistants and messengers with them. Once Joana arrived to the scene, they were sent by Jupiter to assist Vulcan defeat her.
 
@@ -72,16 +72,16 @@ Ancient Priest:
 This is an enemy that represented the people who gave cult to the Roman Gods in ancient times. It’s the remains of what has been left after centuries of living in those places under the rule of the Roman Gods. The powers of this being are the ability to throw fireballs and to multiply itself, replicating with full power. It will be a minion that will appear as mini-boss.
 
 
-Level traps/obstacles:
+###Level traps/obstacles:
 
 Juno’s chair: This trap is a replication of the chair that Vulcan gave to Juno in the myth. In this trap, if Joana touches the chair, she can free herself, and can lose one life if any minion or enemy beats her.
 Magma Rivers: Across the workshop within the volcanoe where Vulcan furnace is located, there are several magma rivers that are fatal for Joana if she touches them.
 
-Level description: 
+###Level description: 
 
 This level is a forge or furnace, carved inside a Volcanoe where Vulcan was placed by the Roman Gods. For his followers, Vulcan was a defensive nature, so his location is just outside the inner dimensions of the game. He is a defender of the roman Gods endeavors. There are magma rivers running, some tremor or earth movements, caused by the God (even when he is not present). There are different forge materials in the walls, as well as several Trebarunas altars. There are some arms piled that belonged to defeated enemies of the God and or given as sacrifice of fire (some of them are burning). There are several treasures that Joana can collect, as well as precious objects that each Cyclop has, which she can exchange at the altars. 
 
-Lusitanian God:
+###Lusitanian God:
 
 Endovelicus: 
 
@@ -91,7 +91,7 @@ She explain her that he is a trascendetal God, that is, a God that can go from t
 
 ##THIRD LEVEL (PROTOTYPE)
 
-Boss:
+###Boss:
 
 Bacchus: God of Wine and Drama
 
@@ -109,7 +109,7 @@ Interactions:
 
 He tries to induce Joana into join the side of the Roman Gods, when she enters “The Rite” and betray the Lusitanian deities, asking her to become one of his “Bacchantes”. He tells her that she could become the most important member of his rites, and that they are well known for receiving exclusive members, limiting the power of men, giving her the power to allure anyone she wants and avoid falling into the Underworld for the eternity.
 
-Mini-Boss:
+###Mini-Boss:
 
 Fauno:
 
@@ -119,11 +119,11 @@ The flute: He uses a flute to attack Joana when they meet, striking her and then
 
 Hiding the actual Trebaruna’s altars: When an altar is close to a pine tree, this might be not an actual altar, but a trap that will damage Joana’s health, in the Fauno’s forest. When the Fauno plays his flute, when he is they haven’t met yet in the first part of the level, the different altars morph as well, for that reason, Joana has to do what she can to not have to use any of the altars when the flute is heard. The issue is that Joana, when the level is at this part, doesn’t know about it, so caution is advice after the first damages.
 
-Music: 
+###Music: 
 
 Sound is joyful, but also repetitive and hypnotic. 
 
-Location: 
+###Location: 
 
 The place is full of grape fruits, it is the first Hall that Joana enters in the game. The place is divided by several walls. The final room has an inscription “The Rite” in Latin. In the first room of this big hall, there are several roman soldiers drinking in a couple of tables. They look drunk, they begin to attack Joana throwing what seems to be cups of wine. There are several fountains that seem to be used for her to recover, but they are actually a wine possessed by the spirit of Bacchus. Each time she touches one of the fountains, she is weaken and takes her around 5 seconds to get rid of the effects. When she is affected, movement of the character is altered and she is more vulnerable to the attack of the soldiers. The place is made out of gold.
 
@@ -131,7 +131,7 @@ From the previous level, Joana is holding an Iron shield that was made by Vulcan
 
 There is pre-boss battle with Cerberus, a wild hound that is sent by Pluto from the underworld to avoid Joana to advance. Pluto knows that, after Joana defeated Vulcan with the aid of the sword empowered by the spirit of Trebaruna. She uses both the sword and the iron shield to battle in this level, especially against Cerberus.
 
-Level  Summary (protoype): The location of this level consists in:
+###Level  Summary (protoype): The location of this level consists in:
 
 First Room (Joy): It is the first hall Joana enters in the whole game after passing through the first cave and Vulcans’ Fire Atelier. It has walls covered in gold, four statues in each corner (Three statues of Bacchus and one that says “Augusta”). There are four tables and grape ornaments, as well as chairs and other things, and it is implied that a celebration has been going on for long time in that place.  Each table has from 3 to 4 roman soldiers who act as if they were drunk. They do not know that Joana is in the nearby until she approaches the door to enter the second room. In order to do that, she must pass by one of the four tables, which makes the soldiers to follow her. As she runs, she passes through the four tables and has to defeat the soldiers. They through grapes and wine, as well as their spears at her. This room as an inscription that says “Joy for life is what wine is for tears”.
 
