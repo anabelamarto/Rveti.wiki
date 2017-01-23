@@ -16,7 +16,7 @@ Joana, a young amateur archeologist and student, who is presented as a curious p
 
 Minerva
 
-###Powers:
+Powers:
 
 Minerva is able to throw spears that she make appear in her right hand, is very strong and powerful in her attacks, and can freeze her opponents with throwing the web of a spider that she follows her, Arachne, for few seconds, time in which she beats her opponents and throw her spears. She is in charge to maintain Trebaruna’s physical manifestation trapped, as well as to be vigilant of her powers. When she encounters Joana, at the beginning of the game, after Joana has heard the voice of Trebaruna guiding her, she manifest to Joana and tries to convince her to join the Roman side, telling her that she is one of the main reasons The Lusitanian deities are not remembered, as Minerva’s original nature was associated with memories, thus her name. She keeps Trebaruna’s altars covered with Arachnes web, making impossible to anyone to be in contact with them, unless she is defeated.
 
@@ -140,7 +140,7 @@ Third Room (Bitterness): This is the moment when Joana confronts Cerberus. The h
 
 Final Room (Secret Rite): Here the Roman God Bacchus reveals himself. The room has one big table in the middle. Four fountains of red wine in each corner. He is at the end of the room. After Joana defeated Cerberus, she becomes unable to use the “Augusta” statue that allows her to recover. So the players must be aware that she might be defeated by Bacchus. Bacchus asks Joana to join him and tells her that she can be happy as when she was a child and forget about her journey and the suffering that it might bring her. He tells her “Be a Bacchante my dear”. She rejects him and tell him to free Sucellus who is trapped as a figure on a wall. To her rejection, Bacchus responds with an attack called “The Grapes of Wrath” which consists in throwing bunches of grapes from his mouth. As Bacchus floats in the air, objects and other things are not obstacles to him, so Joana must be able to move fast through these things. She can take refugee behind several pillars, but she can’t touch the poisonous fountains. She can use the shield to avoid Bacchus attack’s, and approach to him and injure him with the sword. If she hits him three times, Bacchus changes color, but his fury grows, so he uses another technique to try to dominate Joana, “Bacchanalia Suspire” that induces Joana to a state of vertigo or drunkenness which allows Bacchus to be able to hit her if the player doesn’t raise the shield fast enough. In addition to this, each fountain begins to throw poisonous wine. So, the player must avoid several obstacles and hurting items, use the shield to defend and counterattack when after the good uses both techniques. Once Joana defeats the Bacchus, he disappears and several women that looked like gold paintings over the walls are liberated, as they were people that lived under his spell. Then, Sucellus thanks Joana and gives her an increase of resistance to attacks thanks to the mystic grapes that Bacchus had in his power and belonged to Sucellus. The Lusitanian god then tells Joana that she can be able to endure more damage if she gets the mystic grapes and blesses her telling her that she now poses his “Grapes of Joy” which will allow Joana to attack up to 5 times her enemies, as projectiles, like Bacchus used his Grapes of Wrath. Then Sucellus disappears after telling Joana his spirit will be with her waiting for when she arrives to Jupiter’s presence. There is an inscription in this room that and this inscription reads “You never grow old if you dare to win a war.”
 
-Level Characters (non-bosses):
+###Level Characters (non-bosses):
 
 Roman: 
 
@@ -158,11 +158,11 @@ She arrives with an Iron Sword (obtained in the first level) and an Iron Shield 
 
 ##FOURTH LEVEL
 
-Synopsis:
+###Synopsis:
 
 Our hero leaves Bacchus’s Palace through an interdimensional door and arrives to a forest cover in snow, cold and with a feeling of isolation. There, she encounters several guards before the Fauno appears in front of her and uses his powers to avoid her reaching the inner depths of the level, and battle the enemy that has two of the Lusitanian Gods related with natural elements captive…
 
-Enemies:
+###Enemies:
 
 Pre-Boss battle:
 
@@ -206,7 +206,7 @@ Cale:
 The Elder, Cale is the Goddess that will be freed once Joana liberates her and Tongoenabiago by defeating Tellus. She is in the forest, outside the temple and her figure can be carved over several trees covered by snow. When her soul is liberated, the snow slowly begins to disappear and the waters begin to run (as does Tongoenabiago’s fountain). She tells Joana that she is “The Elder” and she is dressed in humble way, with her face covered by a veil. She explains how she had power to watch over animals, forests and flora alike, but that Tellus saw in her someone who people would prefer and that her influence wouldn’t manifest over the will of those who sought Cale for since immemorial times, as she is as old as the Earth itself. She tells that as her soul was trapped by Tellus, that magical forest fell in an almost eternal winter, and all animals perished there, people either left or die due to the extreme conditions, and once Tellus began to be forgotten, she decided to dedicated her life to watch that Cale wouldn’t be free and enjoy recognition by new generations. She tells Joana about how sad is that because they both represented for a lot of people love for nature, but for some strange reason, Tellus stopped carrying about that, as the Fauno did about helping travelers through the forests. 
 To show her gratitude, Cale tells Joana that she will have available a Veil similar to her own at her old friend Trebaruna’s altar. She tells Joana that the veil will protect her from attacks similar to those that Fauno did with her flute when he played and reduced her health, but that if she uses it, she won’t be able to use Trebaruna’s shield, hence, she must decide wisely. Moreover, she offers as well an increase of the Grapes of Joy technique that Joana acquired from her old friend Suchellus, but that when the time comes, she just can take one of the other for saving her.
 
-Level setting:
+###Level setting:
 
 The level is basically divided in three parts:
 In the first one, Joana explores the surroundings, finds out that the guards do not attack her when a flute sounds, which makes appear several altars, but not all of them are good for her, as some are just a trap created by the flute’s sound. After she defeats several guards, she advance through the level, which can be very dense and populated. 
@@ -216,11 +216,11 @@ When she achieves to get to the temple of Tellus, a fountain can be seen outside
 
 ##FIFTH LEVEL
 
-Synopsis
+###Synopsis
 
 Our heroine walks through the walls at the deepest part of Tellus Temple and her sight is blinded by a gaze of light. She hears a relaxing sound of water running, and suddenly finds herself walking through a water flow, with the surrounding beauty of nature, trees, full of colors, but what she doesn’t know are the dangers that this place reserve for her, as powerful enemies are waiting for her and will not hesitate to stop her once and for all. 
 
-Enemies:
+###Enemies:
 
 Tiberinus: A Roman God associated with rivers is waiting for Joana to appear. In his realm, the flow of the river runs through two paths, one near the coast and another one that goes to the inner limits, literally to the Hades itself, another one would send back Joana to her reality and will erase any memory of her travel and adventure. This Tiberinus present himself as the one who saved from the River Tiber the children Romulus and Remus and tells her that if she dares to cross the his river, she will suffer.
 
@@ -252,7 +252,7 @@ Trident stroke: Once Joana is close enough to Neptune, he uses his trident again
 
 Once she defeats him, the bridge of rocks is destroyed and she falls through the waterfalls. Mercury can be seen falling at her side, leaving her going deep into the waters.
 
-Lusitanian Goddess:
+###Lusitanian Goddess:
 
 Nabia:
 
@@ -261,7 +261,7 @@ All is black and Nabia asks Joana to not be scared of her transcendence, which s
 
 When Joana is fully awake, she is at a coast, of what looks like a big river or lake, and a boat, that seems to belong to Nabia, which she uses to be the companion of the death to the other realm, is there…
 
-Level Description:
+###Level Description:
 
 The first part of the level is the set-up of the river challenge, first Joana is able to walk, as the water level is low, but slowly, as she advances, the flow becomes stronger and it is harder to move through it. 
 There are guards that appear and she must fight them, and avoid the fig trees that are being manipulating by Tiberinus. To use as help, the level offers several Altars, but that are difficult to reach thanks to the increasing flow of the waters, at the margins of the river. 
@@ -278,11 +278,11 @@ Once she is underneath the waters, Nabia escapes from a water prison where Tiber
 
 The Styx
 
-Synopsis:
+###Synopsis:
 
 Our heroine awakes at the shores of what is seems a big lake or sea, there she finds a boat that seems to belong the Goddess Nabia, which she used to bring the death to the House of Berobreo or Heavens. She finds there, in the boat, an old God named Charun who tells her that she must give him an offer if she wants him to take her to the Hades. Nabia appears and tells her that she must accomplish that task and cross the Styx if she wants to advance and recover herself. But the dangers of this level are more challenging that the boat trip.
 
-Enemies:
+###Enemies:
 
 Death Guards:
 
@@ -308,7 +308,7 @@ As the Goddess of rivers, water flow and companion of the dead, and being the ow
 
 Once Joana defeats Chorun, Nabia takes control of her boat and brings Joana to the deeper levels of the Styx, where she finds herself at the gates of Hades. In this moment, Nabia tells her she will keep her in her hard, and tell her that she is know in the shore, the sands of the other realm, tells her “for once, to live I ask, as alive I bring you here, shall nor dead nor fear, which is its other face, make you fall”. She finally goes away and both, she and her boat vanish in the waters, ascending and disappearing.
 
-Level Description:
+###Level Description:
 
 The level begins with Joana waking up, without much energy and with her weapons and protection damaged. She looks a bit sick, almost without life. She walks a bit through the shore until she finds a big boat where encounters Charun. The place she is in looks totally grey, very different from the previous level/dimension, where everything was blueish and green. Here everything looks dark, grey and death. 
 
@@ -325,11 +325,11 @@ When she defeats Chorun, the boat is guided by Nabia to the Gates of the Hades, 
 
 ##SEVENTH LEVEL
 
-Synopsis
+###Synopsis
 
 Our heroine arrives after crossing the Styx in the boat of Nabia and after the defeat of Charun. Once she arrives to the Gates of the Hades, she enters to the dominion of the Underworld (other realms Inferno), where she must rescue two Lusitanian Gods, but one of the most powerful Roman Gods will leave his wrath to fall over her.
 
-Enemies:
+###Enemies:
 
 Cerberus:
 
@@ -357,7 +357,7 @@ Pluto has captive Proserpina who as for help from Joana to liberate her as well.
 
 Pluto has a bident that he uses as a weapon to give fatal blows to Joana, which makes this God the most powerful so far that Joana has fought.
 
-Lusitanian Gods
+###Lusitanian Gods
 
 Luru:
 He is a Lusitanian God of Death, who liberates the living from their bodies and bring them to the Underworld safe. Is an immortal God who was living inside a rocky cape when the Roman Gods took the Lusitanian Pantheon under their control, being one of the last that was taken.
@@ -367,7 +367,7 @@ When Joana fights against Cerberus, once she defeats the Hound, a bident belongi
 Another ability that now Joana acquires is to be able to use rocks as projectiles, as gift given by Luru who was known as the Lord of the Rocks and Stones.
 
 
-Level Description:
+###Level Description:
 
 Joana first arrives to the Gates of the Underworld and once there she must walk through a difficult path full of moving stones and magma underneath. The place is almost cape-like in form, although it stills has the resemblance of the grey tones of the previous level. 
 
@@ -382,11 +382,11 @@ When the Boss is dead, the Gods are liberated and Proserpina can go with Ceres, 
 
 ##EIGHT LEVEL
 
-Synopsis
+###Synopsis
 
 After the liberation of Luru, and the defeat of Pluto at the deepest region in the Hades, Joana is guided by Luru from the Underworld and learns that it was her spirit fighting in the other realm since she confronted Tiberinus and Neptune, after falling into the waters of the waterfall. Now totally awaken, Luru tells her that she is closed to the dominions of Jupiter, but first has to defeat the second stronger Romand God, who is at the end of a golden valley, where food from the earth embellish the horizon. A beautiful valley full of life, agriculture is awaiting for Joana, but a very powerful figure is looking to defeat her…
 
-Enemy:
+###Enemy:
 
 Mini Boss
 
@@ -429,7 +429,7 @@ She will recognize is the Lusitanian God of War.
 
 Spears and Shield: avoiding Mars attacks, Joana can defeat the Wolf and then Mars will shift between throwing spears and using his sword, he is a very durable and fast opponent, so, Joana must be very careful of her movements. 
 
-Lusitanian God:
+###Lusitanian God:
 
 Cariocecus:
 
@@ -437,7 +437,7 @@ His image is embedded on one shield, once Joana defeats Mars, the Woodpecker wil
 
 He will give Joana a Goat Skull that will allow help Joana as a shield and attack weapon thanks to its horns. He will tell her how goats were part of his tribute in the past and that now she will have a silver Goat Skull to defend herself in this war. She will be able to wear it in her right hand.
 
-Level Description
+###Level Description
 
 The first stages of the level will be presented in an open golden field, a valley, that will slowly mix with fruit trees and agricultural setting. Joana will face Anna Perenna, who will attack her with the powers of the Lusitanian Gods, and after that, she will face the Wolves, the Woodpecker and finally Mars.
 The place will be always an open space, a mix between open valleys and then laberinth like places, thanks to the vegetation. 
@@ -449,13 +449,13 @@ After defeating Mars, Joana will obtain a new weapon and the big wood wall will 
 
 ##Ninth Level Elements
 
-Synopsis
+###Synopsis
 
 After passing through the great wood walls, following her victory over Mars, Joana can see a long path that takes her to the skies. In the way up, the image of a Palace where Jupiter awaits and where he keeps captive the Lusitanian Gods corporal manifestations. But this long walk won’t be an easy one, as several Roman Zombies appear and, as Joana’s advance seems to begin to be a possibility, the path begins to break slowly, so she must be really careful with her steps. A powerful adversary will appear from the heavens to stop her once and for all…
 
-Mini Bosses:
+###Enemies:
 
-Enemies:
+Mini Bosses:
 
 Castor and Pollux
 
@@ -490,7 +490,7 @@ When she finally destroy the chariot, Arentia is liberated.
 
 Juno and Joana fight, and Juno uses her Kiara as a weapon, in a close combat.
 
-Lusitanian Goddess:
+###Lusitanian Goddess:
 
 Arentia: once she is liberated, Arentia positions herself behind Joana and help her recharge her health one time. Joana defends her as Juno can take her back. 
 
@@ -498,7 +498,7 @@ Being the Goddess the owner of the horses that the Twins had, she gives Joana a 
 
 She reveals to Joana that love for arts might have suffered, as a recognition of the Lusitanian spirit, because forgetting the Lusitanian Gods had that consequence. That people slowly left behind part of their own history, and what Joana might accomplish would change how a culture sees itself.
 
-Level description
+###Level description
 
 This level represents the ascension of Joana towards the Palace of Jupiter. She runs over a wide path, with broken pillars and columns, holes and other kind of things that are over the ground. In some moments, at the borders, as Joana ascends, it’s possible to see the sky and clouds. The path is grey in tone, as if had lost some of its life. There are zombie guards, altars and several enemies with particular powers. There will be one mini boss battle vs  Castor and Pollux, and every defeat will alter more the path, breaking each time more. After this, and at the middle of the path, the actual final boss of the level, Juno, will appear flying in a chariot with Arentia as prisoner. She will battle Joana flying first, and then her peacocks will attack Joana until the battle ends. Joana must be able to move around the wide path without falling or getting busted by the attacks. Once Juno is defeated, Arentia will share a bit of her story with Joana and give her one of her Horses to ride to Jupiter Palace where the final battle will happen.
 
@@ -506,11 +506,11 @@ This level represents the ascension of Joana towards the Palace of Jupiter. She 
 
 The final Battle
 
-Synopsis
+###Synopsis
 
 Joana arrives to Jupiter’s Palace Capitolia, a big temple in the skies. She rides Arentia’s sacred horse to the entry of the Palace Capitolia, with its enormous columns, and a big statue of a chariot drawn by four horses, where the statue of Jupiter has its scepter. To get to the entry, Joana must walk through a long stairs. Joana leaves Arentia’s horse and walks up through the stairs, fighting zombie guards, and finally meeting the most powerful of them all, Jupiter himself, with whom Joana must endure the biggest battle in order to liberate the corporeal manifestation of the Lusitanian Gods…
 
-Enemies
+###Enemies
 
 Jupiter’s Eagle
 
@@ -555,7 +555,7 @@ Thunder Bolts: Jupiter Optimus Maximus raises his right hand and swears by Miner
 
 Eagle Scepter: Jupiter Optimus Maximus is able to throw and get back his scepter, being this weapon used as a baton and as projectile, but thanks to the power-up obtained when Joana liberated Trebaruna, she can resist this attack, although she must be careful when she is closed to the God, because using the Eagle Scepter as baton might damage the shield in a way that it could get broken.
 
-Lusitanian Gods
+###Lusitanian Gods
 
 Arentio:
 
@@ -571,7 +571,7 @@ Bandue:
 
 Bandue is the main Lusitanian God that Jupiter keeps captive, right behind his throne. After his throne is destroyed and he stands up, the full image is visible. This God will bring liberate and bring together all the other Lusitanian Gods once Joana is able to defeat Jupiter Optimus Maximus when he loses all his power and Joana gives him the fatal blow. In that moment the Image of Bandue  breaks from the wall and he manifest. Both his spirit and material manifestation where there. He tells Joana that now that she helped the Lusitanian Gods, and they are no longer under the rule of the Roman Gods, hidden in the darkness of their prisons, he will unify them all. He tells Joana he will bring her to her own world, where she will achieve great things, as she has proven to be of strong soul and will.
 
-Level Description:
+###Level Description:
 
 This level has the action with the Palace Capitolia as the main stage. First, Joana arrives riding Arentias’ horse that was giving to her after the defeat of Juno. When she arrives, Mercury is seen flying over the sky and entering Palace Capitolia, then he tells Jupiter (without Jupiter being visible) that Joana defeated Juno and that she is at the stairs of the Palace. Jupiter being angry by the news, transforms Mercury in kind of image, resembling a paint, similar to how the Lusitanian Gods have been seen so far, as he mentions Mercury that he expected him to be more pragmatic and not just as passive as he was, to what Mercury replies that he doubted for a second about the moral of the situation. Going back to the stairs of the Palace Capitolia, Joana fights against several zombies that are in the path going up, there is a Trebaruna’s Altar there, and Joana learns that there might be just one left inside the Palace, reason for her to be careful in how she uses her abilities and the damage she could take. Once inside, she faces more zombies and the more enemies she defeats, the more the Palace begins to break, there are several traps in the form of images in the walls and statues that, if she is close, will use the weapons they have, such as stone swords, spears and others, damaging Joanas armor and health. After several waves of attacks and traps, she will find the first enemy of this level, Jupiter’s Eagle, they will battle, as the Eagle flies up and dives down attacking Joana with its claws and trying to bite her, or grabbing her and raising them to leave her fall. Later on, the Eagle leaves when she is successful with her attacks and she advances to the inner levels of the place, among the traps there she will have to battle Jupiter’s Bees which will try to attack Joana in groups and she will have to defeat them in waves, and then the Queen Bee, which is a giant Bee that tries to sting Joana. After that, Joana finally makes it to the last hall, where Jupiter is sitting in his throne waiting for her. There she finds the images of all the Lusitanian Gods she liberated, meaning that those are their material bodies, claiming to be freed from Jupiter’s imprisonment. She successfully frees Trebaruna completely, and this Goddess powers-up her ability to take damage, changing her armor. Trebaruna decides to gives as much power to Joana as possible, because Joana has developed such skill and Trebaruna thinks its better for Joana to fight Jupiter, as the only one that can make the Roman God to fall. Jupiter, feeling that Joana is stronger than he imagined, and recognizing she was the one who defeated them all, transform into the most powerful enemy, Jupiter Optimus Maximus, thanks to the apotheosis that his Eagle produces in him. Then he stands up and they have a fierce battle that slowly destroys the most of the Palace Capitolia, and finally is defeated, allowing Joana to free Bandua, the Lusitanian God from Heavens. Jupiter’s soul is taken by the injured Eagle that comes back form its transformation protecting Jupiter’s Scepter, and tells the survivors that would bring Jupiter to have eternal rest. Bandua then destroys the walls with the help of Joana and the remaining Lusitanian Gods that had their material bodies trapped are freed and one by one their spirits are unified with their bodies by Bandue, who bonds them together once again after long time. Bondue tells asks Joana’s trust and tells her they all must abandon Palace Capitolio, that is breaking apart. She must jump from a hole that is in a wall there and she will be guided by the Lusitanian Gods to her own reality as her work is completed there. So, Joana jumps with them and her eyes close while falling…
 
