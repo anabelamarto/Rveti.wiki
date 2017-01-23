@@ -1,6 +1,8 @@
 # Rveti
 Dig up lusitan past beliefs
 
+***
+
 #Game Overview
 ## Game Concept
 A young archeologist falls into a cave during an excavation where she learns that ancient gods of one culture have trapped their counterparts from another culture into oblivion. Entrusted by the last remaining power of the only deity left, she must travel through different levels, acquiring combat experience and knowledge that will allow her to defeat her enemies and survive this fantastic underworld, in order to rediscover a long forgotten mythology.
