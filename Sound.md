@@ -14,4 +14,3 @@ About 300 sound files were created for the game,  for their easy manipulation an
 Some sound examples can be heard in the videos below:<br>
 [Die scenes](https://youtu.be/CIbdhy7EnKM)
 [Owl scene](https://youtu.be/yPK5WwO_ieI)
-Add Comment
