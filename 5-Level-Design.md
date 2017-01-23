@@ -11,7 +11,7 @@ After the fight the player is led to a room which contains an Altar. The Altar i
 The next room is a room where all elements introduced in this level are used to test the player one final time before he faces the boss, Minerva, in the last room.
 This level aims to introduce the player to the game, thus providing multiple rooms with only the new element presented and offering small challenges to test if they player has understood the basics of combat.
 
-![][[images/level1_sketch.jpg]]
+![]([images/level1_sketch.jpg])
 
 ## Level 2
 
