@@ -35,7 +35,7 @@ The AI created for this game is in part adapted from [Anton Pantev's Unity Movem
 
 Every enemy possesses a radius on which upon the player entering will trigger the enemy to go aggressive, called a hunting radius. To break off this aggressive state the player must exit (depending on the enemy) an extended radius.
 
-## Zombie
+## Zombie 
 
 The Zombie enemy uses an adapted version of the PersuteUnit script. This unit is immobile until the player enters it's hunting range, which triggers the unit into persuing the player. This unit causes contact damage to the player, on doing so the unit immobilizes itself for a few seconds to allow the player to reposition.
 
