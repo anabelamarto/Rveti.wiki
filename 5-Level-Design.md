@@ -12,6 +12,7 @@ The next room is a room where all elements introduced in this level are used to 
 This level aims to introduce the player to the game, thus providing multiple rooms with only the new element presented and offering small challenges to test if they player has understood the basics of combat.
 
 [[https://github.com/anabelamarto/Rveti.wiki/master/images/level1_sketch.jpg|alt=level 1]]
+[[/images/level1.png]]
 ![test](http://i.imgur.com/oqw2nR3.png)
 
 ## Level 2
