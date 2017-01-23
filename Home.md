@@ -20,7 +20,7 @@ A young archeologist falls into a cave during an excavation where she learns tha
 2D Single-player Action Adventure 
 
 ## Team
-Anabela Marto - Art
+Anabela Marto - Illustration and Animation
 
 Ever Solano - Story
 
